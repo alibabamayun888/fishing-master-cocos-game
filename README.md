@@ -142,6 +142,11 @@ ant debug
 | `docs/` | 详细部署文档 |
 
 ## 产品截图
+<table>
+  <tr><td><img src="docs/assets/screenshots/3333.png" alt="Cocos 捕鱼金币大厅界面" width="380"></td><td><img src="docs/assets/screenshots/4444.png" alt="Fishing Game 渔场选择界面" width="380"></td></tr>
+  <tr><td><img src="docs/assets/screenshots/2222.png" alt="每日登录领奖界面" width="380"></td><td><img src="docs/assets/screenshots/6666.png" alt="每日乱斗界面" width="380"></td></tr>
+  <tr><td><img src="docs/assets/screenshots/9999.png" alt="捕鱼游戏中界面" width="380"></td><td><img src="docs/assets/screenshots/88888.png" alt="Fish Shooter 捕鱼游戏中界面" width="380"></td></tr>
+</table>
 
 ## 合作
 
