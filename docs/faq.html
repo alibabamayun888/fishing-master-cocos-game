@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>常见问题 · 捕鱼掌门人源码 | Fishing Master</title>
+  <meta name="description" content="关于捕鱼掌门人（Fishing Master）源码仓库的高频问题：开源范围、7 大系统支持情况、MIT 许可与商业版获取方式、部署环境说明。">
+  <meta name="keywords" content="捕鱼源码常见问题, 捕鱼掌门人授权, Cocos2d-x 捕鱼部署, fishing master faq">
+  <meta name="author" content="alibabamayun888">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://alibabamayun888.github.io/fishing-master-cocos-game/faq.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://alibabamayun888.github.io/fishing-master-cocos-game/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://alibabamayun888.github.io/fishing-master-cocos-game/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://alibabamayun888.github.io/fishing-master-cocos-game/en/">
+  <link rel="alternate" hreflang="x-default" href="https://alibabamayun888.github.io/fishing-master-cocos-game/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Master">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="常见问题 · 捕鱼掌门人源码 | Fishing Master">
+  <meta property="og:description" content="开源范围、7 大系统、部署环境与商业授权高频问题解答。">
+  <meta property="og:url" content="https://alibabamayun888.github.io/fishing-master-cocos-game/faq.html">
+  <meta property="og:image" content="https://alibabamayun888.github.io/fishing-master-cocos-game/assets/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="常见问题 · 捕鱼掌门人源码">
+  <meta name="twitter:description" content="开源范围、7 大系统、部署环境与商业授权高频问题解答。">
+  <meta name="twitter:image" content="https://alibabamayun888.github.io/fishing-master-cocos-game/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0c4a6e">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=20261215">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261215">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261215">
+  <!--[if lt IE 9]><link rel="stylesheet" href="assets/css/ie-fix.css?v=20261215"><![endif]-->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "这个仓库包含哪些内容？", "acceptedAnswer": {"@type": "Answer", "text": "包含 C++ SProxy + Python 嵌入调度核心、Cocos Lua 子游戏入口与视图模块、以及项目文档与游戏截图。"}},
+        {"@type": "Question", "name": "如何获取预构建 APK 与完整工程？", "acceptedAnswer": {"@type": "Answer", "text": "请联系 Telegram @alibabama401 或发送邮件至 ttpoker40@gmail.com。"}},
+        {"@type": "Question", "name": "开源部分可以商用吗？", "acceptedAnswer": {"@type": "Answer", "text": "开源部分采用 MIT License 发布，可用于学习、研究与二次开发；商业部署前请遵守当地法律法规。"}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://alibabamayun888.github.io/fishing-master-cocos-game/"},
+        {"@type": "ListItem", "position": 2, "name": "常见问题", "item": "https://alibabamayun888.github.io/fishing-master-cocos-game/faq.html"}
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./">Fishing Master · 捕鱼掌门人<small>Cocos2d-x + Lua 客户端 · C++ SProxy / Python 服务端</small></a>
+      <span class="lang"><a href="./">简体中文</a><a href="./zh-tw/">繁體中文</a><a href="./en/">English</a></span>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="./">首页</a>
+        <a href="./features.html">功能与能力</a>
+        <a href="./architecture.html">架构与目录</a>
+        <a href="./deployment.html">部署与构建</a>
+        <a href="./faq.html">常见问题</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="./">首页</a><span>/</span><span>常见问题</span></nav>
+      <section class="hero">
+        <h1>常见问题</h1>
+        <p class="lead">关于仓库开源范围、技术栈选型、试玩体验与商业授权的高频问题。</p>
+      </section>
+      <section>
+        <h2>全部问题<span class="en">All questions</span></h2>
+        <div class="faq-item">
+          <h3>这个仓库包含哪些真实代码？</h3>
+          <p>包含 C++ SProxy + 嵌入式 Python 引擎骨架（<code>main.cpp</code>、<code>svc.cpp</code>、<code>sproxy.h</code>、<code>processor.h</code>、<code>pythonengine.cpp</code>、<code>admin_commands.cpp</code>）和 Cocos Lua 子游戏与 UI 视图代码（<code>GameEntry.lua</code>、<code>_init.lua</code>、<code>view/</code>、<code>utils/Solution.lua</code>）。</p>
+        </div>
+        <div class="faq-item">
+          <h3>完整商业版本包含哪些额外交付物？</h3>
+          <p>包含完整的 Cocos2d-x + Lua 客户端工程、Python Twisted + Node.js 服务端、<code>database/db_dump.sql</code> 数据库文件、运营管理后台、部署脚本以及可直接安装试玩的 Android APK。</p>
+        </div>
+        <div class="faq-item">
+          <h3>为什么推荐先用 APK 试玩？</h3>
+          <p>通过预构建 APK 可以直观确认主大厅、多倍率渔场、炮台技能、锻造、公会、宠物乱斗与特色房间等玩法体验，确认符合产品预期后再进行源码部署或换皮开发。</p>
+        </div>
+        <div class="faq-item">
+          <h3>开源部分可以商用吗？</h3>
+          <p>仓库内开源代码遵循 MIT License，可自由用于学习、研究与二次开发。完整未加密源码与商业部署授权可通过 Telegram <a href="https://t.me/alibabama401">@alibabama401</a> 或 Email <a href="mailto:ttpoker40@gmail.com">ttpoker40@gmail.com</a> 咨询获取。</p>
+        </div>
+      </section>
+      <section>
+        <h2>其他语言版本<span class="en">Other languages</span></h2>
+        <div class="cols">
+          <div class="col third"><div class="card"><h3><a href="./en/faq.html">English FAQ</a></h3><p>English version of scope, build and licensing answers.</p></div></div>
+          <div class="col third"><div class="card"><h3><a href="./zh-tw/faq.html">繁體中文常見問題</a></h3><p>繁體中文版本的常見問題說明。</p></div></div>
+          <div class="col third"><div class="card"><h3><a href="https://github.com/alibabamayun888/fishing-master-cocos-game/issues">GitHub Issues</a></h3><p>提交技术问题或文档改进建议。</p></div></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="base">
+        <p>© 2026 alibabamayun888 / fishing-master-cocos-game · <a href="./">返回首页</a> · <a href="./features.html">功能与能力</a> · <a href="./deployment.html">部署与构建</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

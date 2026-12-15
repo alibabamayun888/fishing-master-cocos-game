@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>功能与能力矩阵 · 捕鱼掌门人源码 | Fishing Master</title>
+  <meta name="description" content="捕鱼掌门人（Fishing Master）功能对照：仓库开源的 C++/Python/Lua 模块与完整商业版 7 大 RPG 系统（捕鱼/锻造/炮台/背包/兑换/公会/宠物）详解。">
+  <meta name="keywords" content="捕鱼掌门人功能, 捕鱼游戏7大系统, 捕鱼锻造系统, 捕鱼公会系统, 捕鱼宠物乱斗, Cocos2d-x 捕鱼源码">
+  <meta name="author" content="alibabamayun888">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://alibabamayun888.github.io/fishing-master-cocos-game/features.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://alibabamayun888.github.io/fishing-master-cocos-game/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://alibabamayun888.github.io/fishing-master-cocos-game/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://alibabamayun888.github.io/fishing-master-cocos-game/en/">
+  <link rel="alternate" hreflang="x-default" href="https://alibabamayun888.github.io/fishing-master-cocos-game/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Master">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="功能与能力矩阵 · 捕鱼掌门人源码 | Fishing Master">
+  <meta property="og:description" content="仓库开源模块与完整商业版 7 大玩法系统能力逐项对照。">
+  <meta property="og:url" content="https://alibabamayun888.github.io/fishing-master-cocos-game/features.html">
+  <meta property="og:image" content="https://alibabamayun888.github.io/fishing-master-cocos-game/assets/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="功能与能力矩阵 · 捕鱼掌门人源码">
+  <meta name="twitter:description" content="仓库开源模块与完整商业版 7 大玩法系统能力逐项对照。">
+  <meta name="twitter:image" content="https://alibabamayun888.github.io/fishing-master-cocos-game/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0c4a6e">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=20261215">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261215">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261215">
+  <!--[if lt IE 9]><link rel="stylesheet" href="assets/css/ie-fix.css?v=20261215"><![endif]-->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Fishing Master",
+      "codeRepository": "https://github.com/alibabamayun888/fishing-master-cocos-game",
+      "url": "https://alibabamayun888.github.io/fishing-master-cocos-game/features.html",
+      "programmingLanguage": ["C++", "Lua", "Python"],
+      "license": "https://github.com/alibabamayun888/fishing-master-cocos-game/blob/main/LICENSE",
+      "author": {"@type": "Organization", "name": "alibabamayun888"},
+      "dateModified": "2026-12-15"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://alibabamayun888.github.io/fishing-master-cocos-game/"},
+        {"@type": "ListItem", "position": 2, "name": "功能与能力", "item": "https://alibabamayun888.github.io/fishing-master-cocos-game/features.html"}
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./">Fishing Master · 捕鱼掌门人<small>Cocos2d-x + Lua 客户端 · C++ SProxy / Python 服务端</small></a>
+      <span class="lang"><a href="./">简体中文</a><a href="./zh-tw/">繁體中文</a><a href="./en/">English</a></span>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="./">首页</a>
+        <a href="./features.html">功能与能力</a>
+        <a href="./architecture.html">架构与目录</a>
+        <a href="./deployment.html">部署与构建</a>
+        <a href="./faq.html">常见问题</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="./">首页</a><span>/</span><span>功能与能力</span></nav>
+      <section class="hero">
+        <h1>功能与能力矩阵</h1>
+        <p class="lead">清晰对照仓库中已开源的源码模块与完整商业版 7 大系统能力范围，便于项目评估与选型。</p>
+      </section>
+      <section>
+        <h2>开源仓库包含的模块<span class="en">What ships in the MIT-licensed repository</span></h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>模块</th><th>代码位置</th><th>职责与说明</th></tr></thead>
+            <tbody>
+              <tr><td>服务主入口</td><td><code>main.cpp</code>、<code>svc.cpp</code>、<code>svc.h</code></td><td>守护进程运行、<code>SIGUSR1</code> 热加载、<code>SIGTERM</code> 优雅退出与 zlib 测试</td></tr>
+              <tr><td>SProxy 与任务分发</td><td><code>sproxy.h</code>、<code>processor.h</code></td><td>网络代理核心、<code>ThreadDataType</code> 任务分类与 <code>CmdMap</code> 命令路由</td></tr>
+              <tr><td>Python 业务引擎</td><td><code>pythonengine.cpp / .h</code>、<code>pyinterface.h</code>、<code>pyutil.h</code></td><td>C++ 嵌入 Python 虚拟机，处理登录、登出、定时器、协议与热更回调</td></tr>
+              <tr><td>管理命令与配置</td><td><code>admin_commands.cpp / .h</code>、<code>config.h</code></td><td>运行时 <code>reload_conf</code>、<code>stats</code> 指令及 <code>sproxymain</code> 脚本路径宏</td></tr>
+              <tr><td>子游戏入口与热更</td><td><code>GameEntry.lua</code>、<code>_init.lua</code></td><td>插件注册、炮台倍率/金币门槛检测（<code>checkLimit</code>）与 CDN 更新包拉取</td></tr>
+              <tr><td>大厅与子游戏视图</td><td><code>view/*.lua</code>、<code>utils/Solution.lua</code></td><td>大厅背景、菜单操作、赔率收益面板、规则与设置面板及连线解算逻辑</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section>
+        <h2>完整商业版 7 大玩法系统<span class="en">Full commercial build systems</span></h2>
+        <div class="cols">
+          <div class="col third"><div class="card"><h3>1. 多鱼场捕鱼</h3><p>深海巨兽、幽灵船长、海妖漩涡等 1–10000 倍鱼场；锁定、狂暴（X2/X4）、冰冻、核弹、号角与神灯技能，含奖金鱼奖池。</p></div></div>
+          <div class="col third"><div class="card"><h3>2. 装备锻造</h3><p>打鱼掉落材料进行装备锻造、强化与进阶，直接提升炮台属性与打鱼金币/弹头收益。</p></div></div>
+          <div class="col third"><div class="card"><h3>3. 炮台养成</h3><p>多套主题炮台皮肤与阵法光环特效，支持独立升级路线与高倍火力解锁。</p></div></div>
+          <div class="col third"><div class="card"><h3>4. 背包与道具</h3><p>统一管理弹头、钻石、魔晶、锻造材料与技能道具，支持一键使用或合成。</p></div></div>
+          <div class="col third"><div class="card"><h3>5. 兑换系统</h3><p>魔晶、积分与勋章可兑换金币、弹头或实物话费等运营奖励。</p></div></div>
+          <div class="col third"><div class="card"><h3>6. 公会社交</h3><p>创建与加入公会、公会排行榜、每日公会任务与公会红包互动。</p></div></div>
+          <div class="col third"><div class="card"><h3>7. 宠物与乱斗</h3><p>犬小八、孙大圣、貔貅龙等宠物培养与随行出战，配套每日单炸/七日累炸宠物乱斗榜单。</p></div></div>
+          <div class="col third"><div class="card"><h3>特色玩法合集</h3><p>海魔来袭、弹头夺宝、三国征战（玉石房间）、宝石迷城、水浒传、百人拼十与王者战纪。</p></div></div>
+          <div class="col third"><div class="card"><h3>大厅与运营后台</h3><p>VIP、月卡、商城、客服、7 日签到、邀请码、排行榜、跑马灯公告及配套管理后台。</p></div></div>
+        </div>
+        <div class="callout">
+          <p>需要获取完整未加密源码、数据库与预构建试玩 APK，请联系 <a href="https://t.me/alibabama401">Telegram @alibabama401</a> 或 <a href="mailto:ttpoker40@gmail.com">ttpoker40@gmail.com</a>。</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="base">
+        <p>© 2026 alibabamayun888 / fishing-master-cocos-game · <a href="./">返回首页</a> · <a href="./architecture.html">架构与目录</a> · <a href="./deployment.html">部署与构建</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

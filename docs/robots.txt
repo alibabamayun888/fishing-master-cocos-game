@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# 站点地图（提交到 Google Search Console / Bing Webmaster Tools）
+Sitemap: https://alibabamayun888.github.io/fishing-master-cocos-game/sitemap.xml
+
+# 允许主流搜索引擎抓取图片与资源
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /

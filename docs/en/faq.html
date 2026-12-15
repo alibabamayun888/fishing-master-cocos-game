@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FAQ · Fishing Master Cocos2d-x + Lua Source Code</title>
+  <meta name="description" content="Frequently asked questions for Fishing Master: repository scope, 7 RPG systems, deployment stack, MIT License, and commercial APK access.">
+  <meta name="keywords" content="fishing master faq, cocos2d-x fishing game source, pypy twisted game server">
+  <meta name="author" content="alibabamayun888">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://alibabamayun888.github.io/fishing-master-cocos-game/en/faq.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://alibabamayun888.github.io/fishing-master-cocos-game/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://alibabamayun888.github.io/fishing-master-cocos-game/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://alibabamayun888.github.io/fishing-master-cocos-game/en/">
+  <link rel="alternate" hreflang="x-default" href="https://alibabamayun888.github.io/fishing-master-cocos-game/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Master">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="FAQ · Fishing Master Cocos2d-x + Lua Source Code">
+  <meta property="og:description" content="Scope, tech stack, demo APK, and licensing questions answered.">
+  <meta property="og:url" content="https://alibabamayun888.github.io/fishing-master-cocos-game/en/faq.html">
+  <meta property="og:image" content="https://alibabamayun888.github.io/fishing-master-cocos-game/assets/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FAQ · Fishing Master">
+  <meta name="twitter:description" content="Scope, tech stack, demo APK, and licensing questions answered.">
+  <meta name="twitter:image" content="https://alibabamayun888.github.io/fishing-master-cocos-game/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0c4a6e">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=20261215">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=20261215">
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261215">
+  <!--[if lt IE 9]><link rel="stylesheet" href="../assets/css/ie-fix.css?v=20261215"><![endif]-->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "What code is included in this repository?", "acceptedAnswer": {"@type": "Answer", "text": "The repository ships the C++ SProxy + embedded Python engine core, Cocos Lua subgame entry and UI views, screenshots, and the documentation site."}},
+        {"@type": "Question", "name": "How do I get the demo APK and full commercial package?", "acceptedAnswer": {"@type": "Answer", "text": "Contact Telegram @alibabama401 or email ttpoker40@gmail.com."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://alibabamayun888.github.io/fishing-master-cocos-game/en/"},
+        {"@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://alibabamayun888.github.io/fishing-master-cocos-game/en/faq.html"}
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="../">Fishing Master<small>Cocos2d-x + Lua Client · C++ SProxy / Python Server</small></a>
+      <span class="lang"><a href="../">简体中文</a><a href="../zh-tw/">繁體中文</a><a href="./">English</a></span>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../">Home</a>
+        <a href="../features.html">Features</a>
+        <a href="../architecture.html">Architecture</a>
+        <a href="../deployment.html">Deployment</a>
+        <a href="./faq.html">FAQ</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a><span>/</span><span>FAQ</span></nav>
+      <section class="hero">
+        <h1>Frequently Asked Questions</h1>
+        <p class="lead">Open-source scope, tech stack, demo APK testing, and commercial licensing.</p>
+      </section>
+      <section>
+        <h2>All Questions<span class="en">FAQ</span></h2>
+        <div class="faq-item">
+          <h3>What code is included in this repository?</h3>
+          <p>The MIT-licensed repository includes the C++ SProxy + embedded Python dispatch engine (<code>main.cpp</code>, <code>svc.cpp</code>, <code>sproxy.h</code>, <code>processor.h</code>, <code>pythonengine.cpp</code>, <code>admin_commands.cpp</code>), Lua subgame entry and UI views (<code>GameEntry.lua</code>, <code>_init.lua</code>, <code>view/</code>, <code>utils/Solution.lua</code>), and product screenshots.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What is included in the full commercial release?</h3>
+          <p>The full Cocos2d-x + Lua client project, Twisted / Node.js server scripts, <code>database/db_dump.sql</code>, admin dashboard, deployment scripts, and prebuilt Android demo APK.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How can I try the game or obtain commercial licensing?</h3>
+          <p>Contact Telegram <a href="https://t.me/alibabama401">@alibabama401</a> or Email <a href="mailto:ttpoker40@gmail.com">ttpoker40@gmail.com</a>.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="base">
+        <p>© 2026 alibabamayun888 / fishing-master-cocos-game · <a href="./">Home</a> · <a href="../features.html">Features</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

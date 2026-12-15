@@ -1,0 +1,29 @@
+# Jekyll 兜底配置：仅在 GitHub Pages 仍以「分支根目录 + Jekyll」方式发布时生效。
+# 推荐做法：Settings -> Pages -> Source 改为 "GitHub Actions"，此时由
+# .github/workflows/pages.yml 直接发布 docs/ 目录（静态、零构建、秒级上线）。
+
+title: "Fishing Master"
+description: >-
+  捕鱼掌门人（Fishing Master）源码：Cocos2d-x + Lua 客户端与 C++ SProxy / Python 服务端，
+  融合捕鱼、锻造、炮台、背包、兑换、公会与宠物 7 大玩法系统，开源部分采用 MIT License。
+author: alibabamayun888
+lang: zh_CN
+url: "https://alibabamayun888.github.io"
+baseurl: "/fishing-master-cocos-game"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# docs/ 由 GitHub Actions 单独发布（多语言静态站），不从 Jekyll 构建，
+# 避免同一内容出现 / 与 /docs/ 两套 URL 造成重复内容。
+exclude:
+  - docs
+  - utils
+  - view
+  - scripts
+  - "*.lua"
+  - "*.cpp"
+  - "*.h"
+
+theme: null

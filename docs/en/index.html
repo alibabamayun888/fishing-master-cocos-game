@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fishing Master — Cocos2d-x + Lua Arcade Fishing Game Source Code</title>
+  <meta name="description" content="Fishing Master source code: Cocos2d-x + Lua client &amp; C++ SProxy / Python server with 7 RPG systems: fishing, forge, cannons, bag, guild &amp; pets.">
+  <meta name="keywords" content="fishing master source code, arcade fishing game source, cocos2d-x lua fishing, fishing rpg source code, game server cpp python">
+  <meta name="author" content="alibabamayun888">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://alibabamayun888.github.io/fishing-master-cocos-game/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://alibabamayun888.github.io/fishing-master-cocos-game/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://alibabamayun888.github.io/fishing-master-cocos-game/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://alibabamayun888.github.io/fishing-master-cocos-game/en/">
+  <link rel="alternate" hreflang="x-default" href="https://alibabamayun888.github.io/fishing-master-cocos-game/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Master">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:title" content="Fishing Master — Cocos2d-x + Lua Arcade Fishing Game Source Code">
+  <meta property="og:description" content="Cocos2d-x + Lua arcade fishing game with RPG forging, guild, and pet brawl systems.">
+  <meta property="og:url" content="https://alibabamayun888.github.io/fishing-master-cocos-game/en/">
+  <meta property="og:image" content="https://alibabamayun888.github.io/fishing-master-cocos-game/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fishing Master — Cocos2d-x + Lua Arcade Fishing Game Source Code">
+  <meta name="twitter:description" content="Cocos2d-x + Lua arcade fishing game with RPG forging, guild, and pet brawl systems.">
+  <meta name="twitter:image" content="https://alibabamayun888.github.io/fishing-master-cocos-game/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0c4a6e">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=20261215">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=20261215">
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261215">
+  <!--[if lt IE 9]><link rel="stylesheet" href="../assets/css/ie-fix.css?v=20261215"><![endif]-->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Fishing Master",
+      "codeRepository": "https://github.com/alibabamayun888/fishing-master-cocos-game",
+      "url": "https://alibabamayun888.github.io/fishing-master-cocos-game/en/",
+      "programmingLanguage": ["C++", "Lua", "Python"],
+      "license": "https://github.com/alibabamayun888/fishing-master-cocos-game/blob/main/LICENSE",
+      "author": {"@type": "Organization", "name": "alibabamayun888"},
+      "dateModified": "2026-12-15"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://alibabamayun888.github.io/fishing-master-cocos-game/en/"}
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="../">Fishing Master<small>Cocos2d-x + Lua Client · C++ SProxy / Python Server</small></a>
+      <span class="lang"><a href="../">简体中文</a><a href="../zh-tw/">繁體中文</a><a href="./">English</a></span>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../">Home</a>
+        <a href="../features.html">Features</a>
+        <a href="../architecture.html">Architecture</a>
+        <a href="../deployment.html">Deployment</a>
+        <a href="./faq.html">FAQ</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <section class="hero">
+        <div class="hero-banner">
+          <img src="../assets/img/og-cover.jpg" alt="Fishing Master Promotional Banner" width="1200" height="630">
+        </div>
+        <h1>Fishing Master — Cocos2d-x + Lua Arcade Fishing Game with RPG Systems</h1>
+        <p class="lead">An arcade fishing mobile game architecture combining multi-room fishing combat with Forging, Guilds, Cannons, Inventory, Exchange, and Pet Brawl systems, backed by a C++ SProxy + embedded Python engine.</p>
+        <p>
+          <a class="btn" href="https://github.com/alibabamayun888/fishing-master-cocos-game">View Source on GitHub</a>
+          <a class="btn ghost" href="../features.html">7 Systems Matrix</a>
+          <a class="btn ghost" href="../architecture.html">Architecture</a>
+          <a class="btn ghost" href="./faq.html">FAQ</a>
+        </p>
+        <div class="pills">
+          <span class="pill dark">Cocos2d-x + Lua</span>
+          <span class="pill dark">C++ SProxy Core</span>
+          <span class="pill dark">Embedded Python</span>
+          <span class="pill dark">MySQL + Redis</span>
+          <span class="pill dark">7 RPG Systems</span>
+          <span class="pill dark">MIT License (open slice)</span>
+        </div>
+        <p class="meta">Updated: 2026-12-15 · English / 简体中文 / 繁體中文 · MIT License</p>
+      </section>
+
+      <section>
+        <h2>What this repository contains<span class="en">Open-source slice vs. commercial build</span></h2>
+        <div class="callout">
+          <p><strong>Scope:</strong> The MIT-licensed open slice provides the C++ SProxy + embedded Python bridge (<code>main.cpp</code>, <code>svc.cpp</code>, <code>sproxy.h</code>, <code>processor.h</code>, <code>pythonengine.cpp</code>, <code>admin_commands.cpp</code>), Lua subgame entry and UI views (<code>GameEntry.lua</code>, <code>_init.lua</code>, <code>view/</code>, <code>utils/Solution.lua</code>), screenshots, and this docs site. The complete client/server project, database dump, admin dashboard, and prebuilt demo APK are available under commercial licensing.</p>
+        </div>
+        <div class="facts">
+          <div class="fact"><div class="num">7 Systems</div><div class="lbl">Fishing, Forge, Cannon, Bag, Exchange, Guild, Pet</div></div>
+          <div class="fact"><div class="num">C++ / Py</div><div class="lbl">SProxy network proxy + embedded Python</div></div>
+          <div class="fact"><div class="num">Cocos Lua</div><div class="lbl">Hot-updatable subgame plugin framework</div></div>
+          <div class="fact"><div class="num">10,000x</div><div class="lbl">Multi-tier rooms, skills &amp; Pet Brawl</div></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Product Preview<span class="en">Live client screenshots</span></h2>
+        <div class="shots">
+          <div class="shot"><figure>
+            <img src="../assets/screenshots/3333.png" alt="Fishing Master Main Lobby" width="480" height="270" loading="lazy">
+            <figcaption>Main Lobby &amp; 7 RPG System Navigation</figcaption>
+          </figure></div>
+          <div class="shot"><figure>
+            <img src="../assets/screenshots/5555.png" alt="Fishing Grounds Selection" width="480" height="270" loading="lazy">
+            <figcaption>Fishing Grounds (1–10,000x &amp; Seat Selection)</figcaption>
+          </figure></div>
+          <div class="shot"><figure>
+            <img src="../assets/screenshots/9999.png" alt="Live Fishing Combat" width="480" height="270" loading="lazy">
+            <figcaption>Live Combat (Lock-on, X2/X4 Rage, Warheads, Pet)</figcaption>
+          </figure></div>
+          <div class="shot"><figure>
+            <img src="../assets/screenshots/88888.png" alt="Boss Hit Effects" width="480" height="270" loading="lazy">
+            <figcaption>Golden Boss Strike &amp; Turret Aura Effects</figcaption>
+          </figure></div>
+          <div class="shot"><figure>
+            <img src="../assets/screenshots/0000000.png" alt="Jackpot Big Win" width="480" height="270" loading="lazy">
+            <figcaption>Big Win Coin Fountain &amp; Prize Fish Pool</figcaption>
+          </figure></div>
+          <div class="shot"><figure>
+            <img src="../assets/screenshots/4444.png" alt="Sea Demon Invasion" width="480" height="270" loading="lazy">
+            <figcaption>Sea Demon Invasion &amp; Crystal Exchange</figcaption>
+          </figure></div>
+          <div class="shot"><figure>
+            <img src="../assets/screenshots/6666.png" alt="Pet Brawl Leaderboard" width="480" height="270" loading="lazy">
+            <figcaption>Pet Brawl (Daily &amp; 7-Day Rankings)</figcaption>
+          </figure></div>
+          <div class="shot"><figure>
+            <img src="../assets/screenshots/2222.png" alt="Daily Check-in Rewards" width="480" height="270" loading="lazy">
+            <figcaption>Daily &amp; Cumulative Check-in Rewards</figcaption>
+          </figure></div>
+          <div class="shot"><figure>
+            <img src="../assets/screenshots/77777.png" alt="Featured Mini-Game Rooms" width="480" height="270" loading="lazy">
+            <figcaption>Featured Rooms (Warhead Treasure, Jade Rooms, Water Margin)</figcaption>
+          </figure></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Contact &amp; Commercial Licensing<span class="en">Get the full source</span></h2>
+        <div class="card">
+          <h3>Need the full unencrypted source, database dump, admin panel, or demo APK?</h3>
+          <p>Reach out directly for commercial deployment licensing, technical onboarding, or custom skinning:</p>
+          <p style="margin:14px 0">
+            <a class="btn" href="https://t.me/alibabama401">Telegram @alibabama401</a>
+            <a class="btn ghost" href="mailto:ttpoker40@gmail.com">Email ttpoker40@gmail.com</a>
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="base">
+        <p>© 2026 alibabamayun888 / fishing-master-cocos-game · MIT License (open slice)</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

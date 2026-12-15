@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>架构与目录结构 · 捕鱼掌门人源码 | Fishing Master</title>
+  <meta name="description" content="捕鱼掌门人（Fishing Master）技术架构：C++ SProxy + 嵌入式 Python 业务调度层、Cocos2d-x + Lua 子游戏热更机制与目录布局详解。">
+  <meta name="keywords" content="捕鱼游戏架构, Cocos2d-x Lua 热更新, C++ 嵌入 Python 游戏服务器, SProxy 架构, fishing master architecture">
+  <meta name="author" content="alibabamayun888">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <link rel="canonical" href="https://alibabamayun888.github.io/fishing-master-cocos-game/architecture.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://alibabamayun888.github.io/fishing-master-cocos-game/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://alibabamayun888.github.io/fishing-master-cocos-game/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://alibabamayun888.github.io/fishing-master-cocos-game/en/">
+  <link rel="alternate" hreflang="x-default" href="https://alibabamayun888.github.io/fishing-master-cocos-game/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fishing Master">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="架构与目录结构 · 捕鱼掌门人源码 | Fishing Master">
+  <meta property="og:description" content="C++ SProxy + Python 嵌入引擎与 Cocos2d-x + Lua 子游戏热更架构详解。">
+  <meta property="og:url" content="https://alibabamayun888.github.io/fishing-master-cocos-game/architecture.html">
+  <meta property="og:image" content="https://alibabamayun888.github.io/fishing-master-cocos-game/assets/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="架构与目录结构 · 捕鱼掌门人源码">
+  <meta name="twitter:description" content="C++ SProxy + Python 嵌入引擎与 Cocos2d-x + Lua 子游戏热更架构详解。">
+  <meta name="twitter:image" content="https://alibabamayun888.github.io/fishing-master-cocos-game/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0c4a6e">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=20261215">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261215">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261215">
+  <!--[if lt IE 9]><link rel="stylesheet" href="assets/css/ie-fix.css?v=20261215"><![endif]-->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Fishing Master",
+      "codeRepository": "https://github.com/alibabamayun888/fishing-master-cocos-game",
+      "url": "https://alibabamayun888.github.io/fishing-master-cocos-game/architecture.html",
+      "programmingLanguage": ["C++", "Lua", "Python"],
+      "license": "https://github.com/alibabamayun888/fishing-master-cocos-game/blob/main/LICENSE",
+      "author": {"@type": "Organization", "name": "alibabamayun888"},
+      "dateModified": "2026-12-15"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://alibabamayun888.github.io/fishing-master-cocos-game/"},
+        {"@type": "ListItem", "position": 2, "name": "架构与目录", "item": "https://alibabamayun888.github.io/fishing-master-cocos-game/architecture.html"}
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./">Fishing Master · 捕鱼掌门人<small>Cocos2d-x + Lua 客户端 · C++ SProxy / Python 服务端</small></a>
+      <span class="lang"><a href="./">简体中文</a><a href="./zh-tw/">繁體中文</a><a href="./en/">English</a></span>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="./">首页</a>
+        <a href="./features.html">功能与能力</a>
+        <a href="./architecture.html">架构与目录</a>
+        <a href="./deployment.html">部署与构建</a>
+        <a href="./faq.html">常见问题</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="./">首页</a><span>/</span><span>架构与目录</span></nav>
+      <section class="hero">
+        <h1>架构与目录结构</h1>
+        <p class="lead">服务端采用 C++ 网络代理底座 + 嵌入式 Python / Twisted 脚本层实现高并发与热更新；客户端基于 Cocos2d-x + Lua 插件化架构按子游戏按需下载更新。</p>
+      </section>
+      <section>
+        <h2>目录结构<span class="en">Repository layout</span></h2>
+        <pre><code>fishing-master-cocos-game/
+├── main.cpp / svc.cpp / svc.h                 # C++ 服务进程入口与信号控制（SIGUSR1 / SIGTERM）
+├── sproxy.h / processor.h                     # SProxy 网络代理核心与多线程协议处理
+├── pythonengine.cpp / .h / pyinterface.h      # C++ 嵌入 Python 引擎与事件上下文桥接
+├── pyutil.h / config.h                        # Python 辅助工具与脚本目录宏（/pyscript/）
+├── admin_commands.cpp / .h                    # 运维管理指令（reload_conf / stats）
+├── GameEntry.lua / _init.lua                  # Cocos Lua 子游戏插件入口、门槛校验与 CDN 更新
+├── utils/Solution.lua                         # 特色玩法配置表与结算工具
+├── view/
+│   ├── ShzUI.lua / ShzMenuUI.lua / ShzRecordUI.lua
+│   ├── CardItem.lua / base/ (Lapa, Line, Player)
+│   ├── bg/ShzLobbyBg.lua / profit/ / rule/ / set/ / temp/
+└── docs/                                      # GitHub Pages 多语言文档站与游戏截图</code></pre>
+      </section>
+      <section>
+        <h2>核心运行分层<span class="en">Runtime layers</span></h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>层次</th><th>关键文件</th><th>工作机制</th></tr></thead>
+            <tbody>
+              <tr><td>网络与信号控制</td><td><code>main.cpp</code>、<code>svc.cpp</code>、<code>sproxy.h</code></td><td>管理服务启动与守护进程化，通过 <code>SIGUSR1</code> 实现不停服配置重载</td></tr>
+              <tr><td>多线程调度</td><td><code>processor.h</code></td><td>区分普通请求线程与响应线程，利用 <code>CmdMap</code> 映射协议号与处理器</td></tr>
+              <tr><td>Python 脚本桥接</td><td><code>pythonengine.cpp</code>、<code>config.h</code></td><td>调用 <code>sproxymain.pythonHandle</code> 处理登录、登出、定时器和协议报文</td></tr>
+              <tr><td>Cocos Lua 插件</td><td><code>_init.lua</code>、<code>GameEntry.lua</code></td><td>检查本地子游戏包与炮台金币门槛，按平台从 CDN 下载差分 zip 更新包</td></tr>
+              <tr><td>UI 视图组件</td><td><code>view/</code>、<code>utils/Solution.lua</code></td><td>解耦界面展示与押倍/连线计算，支持 Spine 动画与 csb 布局</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section>
+        <h2>一次游戏请求与热更流程<span class="en">Typical flow</span></h2>
+        <ol class="card" style="list-style:decimal inside">
+          <li>客户端大厅通过 <code>_init.lua</code> 检查子游戏本地资源是否存在以及炮台/金币门槛（<code>checkLimit</code>）。</li>
+          <li>若资源未就绪，调用 <code>_download()</code> 从 <code>CDN_HOST</code> 拉取对应平台的增量 zip 资源包。</li>
+          <li>进入场景后由 <code>GameEntry.lua</code> 触发子游戏更新并加载模型与视图层。</li>
+          <li>网络报文到达服务端 <code>SProxy</code> 后，由 <code>Processor</code> 封装为 <code>Cpp2PythonContext</code> 路由至 Python 逻辑层处理并写回 MySQL / Redis。</li>
+        </ol>
+      </section>
+    </div>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="base">
+        <p>© 2026 alibabamayun888 / fishing-master-cocos-game · <a href="./">返回首页</a> · <a href="./features.html">功能与能力</a> · <a href="./deployment.html">部署与构建</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
